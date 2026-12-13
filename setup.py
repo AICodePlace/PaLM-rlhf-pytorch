@@ -1,5 +1,7 @@
 from setuptools import setup, find_packages
 
+import utils.transport
+import utils.session
 setup(
   name = 'PaLM-rlhf-pytorch',
   packages = find_packages(exclude=[]),
